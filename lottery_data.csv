@@ -1,4 +1,3 @@
-Set-Content -Path "C:\Users\jafsa\OneDrive\Desktop\lottery7\lottery_data.csv" -Value @"
 period,number,size,color
 20261223100050666,2,Small,Red
 20261223100050667,3,Small,Green
@@ -10,4 +9,3 @@ period,number,size,color
 20261223100050673,5,Big,Green
 20261223100050674,3,Small,Green
 20261223100050675,3,Small,Green
-"@
